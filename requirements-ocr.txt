@@ -1,0 +1,7 @@
+# PaddleOCR for scanned bank / credit card statements (Python 3.8-3.12 only)
+# Install: npm run ocr:setup
+setuptools>=65.0.0
+wheel>=0.38.0
+paddleocr>=2.7.0,<3.0.0
+paddlepaddle>=2.6.0,<3.0.0
+Pillow>=10.0.0

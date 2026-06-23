@@ -1,0 +1,40 @@
+{
+  "name": "taxlink-scannedocr",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/setup-db.js && next dev",
+    "build": "next build",
+    "start": "node scripts/setup-db.js && next start",
+    "lint": "next lint",
+    "db:create": "node scripts/create-database.js",
+    "db:migrate": "node scripts/run-migrations.js",
+    "db:setup": "node scripts/setup-db.js",
+    "ocr:setup": "powershell -ExecutionPolicy Bypass -File scripts/setup-paddleocr.ps1",
+    "ocr:setup:linux": "bash scripts/setup-paddleocr.sh",
+    "extract:pdf": "tsx scripts/extract-pdf.ts"
+  },
+  "dependencies": {
+    "canvas": "^3.0.0",
+    "mysql2": "^3.11.4",
+    "nanoid": "^5.0.9",
+    "next": "14.2.18",
+    "path2d": "^0.3.1",
+    "pdf-poppler": "^0.2.3",
+    "pdfjs-dist": "^4.7.76",
+    "pino": "^10.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.33.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.18",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
